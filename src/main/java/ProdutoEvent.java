@@ -1,10 +1,10 @@
 public class ProdutoEvent {
     private Produto produto;
-    private String cupomPromo;
+    private String cupomPromocao;
 
-    public ProdutoEvent(Produto produto, String cupomPromo) {
+    public ProdutoEvent(Produto produto, String cupomPromocao) {
         this.produto = produto;
-        this.cupomPromo = cupomPromo;
+        this.cupomPromocao = cupomPromocao;
     }
 
     public ProdutoEvent(Produto produto) {
@@ -15,7 +15,7 @@ public class ProdutoEvent {
         return this.produto;
     }
 
-    public String getCupomPromo() {
-        return this.cupomPromo;
+    public String getCupomPromocao() {
+        return this.cupomPromocao;
     }
 }

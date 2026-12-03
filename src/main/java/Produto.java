@@ -31,8 +31,8 @@ public class Produto {
         disponivel = false;
     }
 
-    public void entrarEmPromocao(String cupomPromo) {
-        disparaPromocao(cupomPromo);
+    public void entrarEmPromocao(String cupomPromocao) {
+        disparaEmPromocao(cupomPromocao);
     }
 
     public void adicionarDisponivelListener(ProdutoListener l) {
@@ -68,8 +68,8 @@ public class Produto {
         for (ProdutoListener l : disponivelListeners) l.produtoDisponivel(p);
     }
 
-    private void disparaPromocao(String cupomPromo) {
-        ProdutoEvent p = new ProdutoEvent(this, cupomPromo);
+    private void disparaEmPromocao(String cupomPromocao) {
+        ProdutoEvent p = new ProdutoEvent(this, cupomPromocao);
         for (ProdutoListener l : emPromocaoListeners) l.produtoEmPromocao(p);
     }
 }

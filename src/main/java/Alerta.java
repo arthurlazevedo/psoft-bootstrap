@@ -14,6 +14,6 @@ public class Alerta implements ProdutoListener {
     @Override
     public void produtoEmPromocao(ProdutoEvent p) {
         System.out.println("[" + this.email + "], o produto " + p.getProduto().getNome()
-            + " está em promoção em " + p.getProduto().getLinkAcesso() + " com o cupom " + p.getCupomPromo());
+            + " está em promoção em " + p.getProduto().getLinkAcesso() + " com o cupom " + p.getCupomPromocao());
     }
 }
