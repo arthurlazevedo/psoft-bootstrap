@@ -14,7 +14,7 @@ public class AgenteRecomendacao extends ProdutoListenerAdapter {
     public void produtoEmPromocao(ProdutoEvent p) {
         Produto produto = p.getProduto();
         String categoria = produto.getCategoria();
-        List<Produto> lista = recomendacoes.putIfAbsent(categoria, new ArrayList<>());
+        List<Produto> lista = recomendacoes.computeIfAbsent(categoria, k -> new ArrayList<>());
         
         if (!lista.contains(produto)) lista.add(produto);
         System.out.println("[Recomendação] Lista de recomendacoes da categoria " + categoria + " atualizada");

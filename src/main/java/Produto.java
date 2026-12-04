@@ -48,7 +48,7 @@ public class Produto {
     }
 
     public void removerEmPromocaoListener(ProdutoListener l) {
-        this.emPromocaoListeners.add(l);
+        this.emPromocaoListeners.remove(l);
     }
 
     public String getNome() {
